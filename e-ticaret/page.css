@@ -1,0 +1,34 @@
+.store-preview { display: grid; place-items: center; }
+.store-window { width: min(470px, 100%); overflow: hidden; border: 1px solid var(--line); border-radius: 24px; background: var(--surface); box-shadow: var(--shadow); transform: rotate(1.5deg); }
+.store-content { padding: 24px; }
+.store-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 22px; }
+.store-logo { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; color: #fff; background: linear-gradient(135deg, var(--orange), var(--blue)); font-weight: 900; }
+.cart-pill { padding: 8px 12px; border-radius: 999px; color: #fff; background: var(--orange); font-size: 11px; font-weight: 800; }
+.product-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.product-grid > div { padding: 12px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface-soft); }
+.product-image { display: block; height: 92px; margin-bottom: 12px; border-radius: 11px; }
+.product-one { background: linear-gradient(135deg, #ffb36f, #ff6b00); }
+.product-two { background: linear-gradient(135deg, #7ca6ff, #246bfe); }
+.product-grid strong, .product-grid small { display: block; }
+.product-grid strong { font-size: 12px; }
+.product-grid small { color: var(--muted); font-size: 10px; }
+.order-status { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; padding: 13px 15px; border: 1px solid var(--line); border-radius: 14px; font-size: 11px; }
+.order-status strong { color: var(--green); }
+.commerce-list { grid-template-columns: repeat(2, 1fr); }
+.commerce-process { grid-template-columns: repeat(4, 1fr); }
+.related-section { padding-top: 28px; }
+.related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.related-card { display: grid; gap: 7px; padding: 25px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface-soft); transition: transform .2s ease, border-color .2s ease; }
+.related-card:hover { transform: translateY(-3px); border-color: var(--orange); }
+.related-card span, .related-card small { color: var(--orange); font-weight: 800; }
+.related-card strong { font-size: 17px; }
+
+@media (max-width: 980px) {
+  .commerce-process { grid-template-columns: repeat(2, 1fr); }
+  .related-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .store-window { transform: none; }
+  .commerce-list, .commerce-process { grid-template-columns: 1fr; }
+}
